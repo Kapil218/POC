@@ -24,28 +24,6 @@ body {
   color: var(--foreground);
 }
 
-@layer components {
-  .page-container {
-    @apply mx-auto w-full max-w-2xl px-4 py-8 sm:px-6 sm:py-10;
-  }
-
-  .heading-1 {
-    @apply text-2xl font-semibold tracking-tight sm:text-3xl;
-  }
-
-  .heading-2 {
-    @apply text-xl font-semibold tracking-tight;
-  }
-
-  .text-muted {
-    @apply text-sm opacity-75;
-  }
-
-  .text-link {
-    @apply inline-block text-sm font-medium underline underline-offset-4;
-  }
-
-  .btn {
-    @apply rounded border px-4 py-2 text-sm font-medium disabled:opacity-50;
-  }
+.container {
+  @apply mx-auto w-full max-w-2xl px-4 py-8 sm:px-6 sm:py-10;
 }

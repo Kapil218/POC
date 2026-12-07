@@ -17,9 +17,13 @@ export default function GlobalError({ error, retry }: { error: unknown; retry: (
   return (
     <html lang="en" className={`${geistSans.variable} h-full antialiased`}>
       <body className="flex min-h-full flex-col font-sans">
-        <main className="page-container flex flex-1 flex-col items-start justify-center gap-4">
-          <h2 className="heading-2">Something went wrong.</h2>
-          <button type="button" onClick={retry} className="btn">
+        <main className="container flex flex-1 flex-col items-start justify-center gap-4">
+          <h2 className="text-xl font-semibold tracking-tight">Something went wrong.</h2>
+          <button
+            type="button"
+            onClick={retry}
+            className="rounded border px-4 py-2 text-sm font-medium"
+          >
             Try again
           </button>
         </main>
