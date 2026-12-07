@@ -7,14 +7,12 @@ export const metadata: Metadata = { title: "Products" };
 
 export default function ProductsPage() {
   return (
-    <section className="space-y-6">
-      <h1 className="text-2xl leading-8 font-semibold tracking-tight sm:text-3xl sm:leading-9">
-        Products
-      </h1>
+    <main className="page-container space-y-6">
+      <h1 className="heading-1">Products</h1>
       <ProductForm />
-      <Suspense fallback={<p className="text-sm leading-6 opacity-75">Loading products...</p>}>
+      <Suspense fallback={<p className="text-muted">Loading products...</p>}>
         <ProductList />
       </Suspense>
-    </section>
+    </main>
   );
 }

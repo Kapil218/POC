@@ -1,7 +1,9 @@
-export default function ProductsLoading() {
+export default function Loading() {
   return (
-    <p className="py-4 text-sm leading-6 opacity-75" role="status" aria-busy="true">
-      Loading...
-    </p>
+    <main className="page-container">
+      <p className="text-muted" role="status" aria-busy="true">
+        Loading...
+      </p>
+    </main>
   );
 }
